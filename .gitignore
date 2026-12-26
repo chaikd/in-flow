@@ -1,0 +1,59 @@
+# Environment configuration (keep the public template)
+.env
+.env.*
+*.env
+*.env.local
+!.env.example
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# ============================================
+# Node.js and Frontend Build
+# ============================================
+# Node modules
+# No trailing slash: also ignore symlinked installs borrowed by worktrees.
+node_modules
+
+# Next.js build output
+.next/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# ============================================
+# Common Output and Cache Directories
+# ============================================
+# Output directories
+output/
+outputs/
+
+# Cache directories
+cache/
+.cache/
+# Log files
+*.log
+
+# ============================================
+# IDE and Editors
+# ============================================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.DS_Store
+.vercel
+*.pem
+coverage/
+.eslintcache
+*.log.*
+.idea/
+*.swp
